@@ -13,7 +13,7 @@ The public questions and their answer keys are in `questions.csv`, which opens i
 | `quote` | The exact words of those articles, from the official English text |
 | `source` | The file in `sources/text/` the quote comes from |
 | `status` | `draft`, `checked` (by me, against the text) or `reviewed` (by a lawyer) |
-| `old_law_differs` | `yes` if the 1980 law gave a different answer, with a short note |
+| `old_law_differs` | `yes` with a short note if the 1980 law gave a different answer, `no` if it didn't, or `unchecked` until I've checked it against the 1980 text |
 
 `scripts/check_questions.py` checks every quote word for word against the official text. Names, employers and
 figures in the questions are all made up.
