@@ -26,7 +26,7 @@ TOPIC_MAP = ROOT / "docs" / "topic-map.csv"
 
 COLUMNS = ["id", "type", "topic", "question", "answer", "articles", "quote", "source", "status", "old_law_differs"]
 TYPES = {"Fact", "Calculation", "Scenario", "Outdated-law trap", "Hand-off"}
-STATUSES = {"draft", "reviewed", "final"}
+STATUSES = {"draft", "checked", "reviewed"}
 INSTRUMENTS = {
     "Decree-Law 33/2021": "decree-law-33-2021.txt",
     "Cabinet Resolution 1/2022": "cabinet-resolution-1-2022.txt",
@@ -129,8 +129,8 @@ def main():
         if row["status"] not in STATUSES:
             problems.append(f"{tag}: unknown status {row['status']!r}")
         old = row["old_law_differs"]
-        if not (old == "no" or re.match(r"^yes: \S", old)):
-            problems.append(f"{tag}: old_law_differs must be 'no' or 'yes: <short phrase>'")
+        if not (old in ("no", "unchecked") or re.match(r"^yes: \S", old)):
+            problems.append(f"{tag}: old_law_differs must be 'no', 'unchecked' or 'yes: <short phrase>'")
         if topics and row["topic"] not in topics:
             problems.append(f"{tag}: topic {row['topic']!r} is not in docs/topic-map.csv")
 
