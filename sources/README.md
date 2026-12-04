@@ -105,3 +105,18 @@ A few things were judgement calls:
    it.
 7. Law firm pages give 31 August 2024 as the date Decree-Law No. (9) of 2024 took effect. I couldn't confirm that
    from an official source. No question depends on it.
+8. Resolution Article 19(1) lets a worker carry forward "not more than half of the annual leave". Decree-Law
+   Article 29(5) lets the employer approve carrying forward the balance "or days thereof", and Article 65(4) applies
+   an establishment's rules where they are more beneficial to the worker. It isn't clear whether a company policy can
+   allow more than half to be carried, so no question asks it.
+9. Article 51(4) and Article 33(2) leave unpaid days out of the service term. Neither says whether that can take
+   someone below the one year of continuous service that Article 51(2) needs before any gratuity is due. Left out.
+10. Resolution Article 15(4)(b) exempts supervisors who hold the employer's authority from "the provisions relating
+    to the maximum working hours". It doesn't say whether overtime pay under Decree-Law Article 19 still applies to
+    them. Left out.
+11. Article 43(2) allows the notice period to be waived or shortened by agreement "while preserving all the rights of
+    the worker for the notice period agreed upon". It isn't clear whether that means full notice pay when it is the
+    worker who asks to leave early. Left out.
+12. Resolution Article 13(1) allows fundamentally different work "as an exception that is considered necessary, or to
+    prevent an accident, or to repair damage caused by the worker", which reads wider than Decree-Law Article 12(1).
+    Q028 uses a permanent move, which neither text allows without consent, so the difference doesn't decide it.
