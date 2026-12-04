@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "UAE Employment Law AI Benchmark"
+type: dataset
+authors:
+  - family-names: Priya
+    given-names: Akansha
+repository-code: "https://github.com/akansha-priya/uae-employment-law-ai-benchmark"
+url: "https://github.com/akansha-priya/uae-employment-law-ai-benchmark"
+license: CC-BY-4.0
+abstract: >-
+  A monthly public test of how free AI chatbots answer questions about UAE employment law (Federal Decree-Law No. 33
+  of 2021 and Cabinet Resolution No. 1 of 2022), with the questions, answer keys, every answer and every grade
+  published. Not legal advice.
+keywords:
+  - UAE
+  - employment law
+  - labour law
+  - human resources
+  - AI evaluation
+  - benchmark
