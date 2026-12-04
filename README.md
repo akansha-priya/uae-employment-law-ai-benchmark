@@ -78,6 +78,7 @@ English text. The scenarios are made up. None is based on a real person or emplo
 | `sources/` | The official texts used, with links, retrieval dates and fingerprints |
 | `docs/` | Topic map and method notes |
 | `scripts/` | Checks that run on every change |
+| `resources/` | Free one-page guides, such as the final settlement checklist |
 | `results/` | Every answer and grade, one folder per edition (from January 2027) |
 
 ## How I keep it fair
