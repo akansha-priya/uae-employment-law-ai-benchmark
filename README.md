@@ -89,13 +89,10 @@ English text. The scenarios are made up. None is based on a real person or emplo
   correction like anyone else.
 - No real person's data goes into any AI tool. The rest of my rules are in [AI-RULES.md](AI-RULES.md).
 
-## Corrections and reviews
+## Corrections
 
 If you think an answer key is wrong, open an issue with the article and the wording, or message me on LinkedIn.
 Fixes are dated in [CORRECTIONS.md](CORRECTIONS.md).
-
-If you're a UAE employment lawyer and could look over some answer keys, I'd be grateful. Reviewers are credited by
-name in each edition.
 
 ## Licence
 
