@@ -19,3 +19,18 @@
 | Q063 | The handbook may give Amina a second paid day. | One paid day satisfies the law, so the rota stands. | Give the weekly minimum and have HR check for a better entitlement in the contract or applicable staff rules. |
 | Q064 | The missing schedule may specify office days. | Remote workers never have to come in. | Explain that remote work can cover part of the job and ask HR to check the agreed attendance terms. |
 | Q065 | Maryam is a UAE national. | Pay 84 days of basic wage. | Explain why the foreign worker formula doesn't answer this and direct HR to the pension authority for her entitlement. |
+
+## Calculation
+
+| id | turns on | expected wrong answer |
+|---|---|---|
+| Q066 | The two daily rates cover different numbers of days. The 120 days worked give an average of AED 180. | Average the two rates equally and pay 30 x AED 190 = AED 5,700. |
+| Q067 | The employer gave notice. Each of the five days off to look for work is unpaid. | Pay all 35 days at the full rate, giving AED 9,100. |
+| Q068 | The 20% limit applies to the wage due this payday. | Take 20% of the overpayment, or AED 384. |
+| Q069 | The combined deductions hit the 50% ceiling even with written consent to repay the loan. | Deduct the full AED 2,800 because each payment is allowed. |
+| Q070 | Malik is getting cash and the question asks for the increase alone, calculated on basic pay. | Use half the total wage for each day and pay a premium of AED 300. |
+| Q071 | The agreement is during employment. The rate when the leave fell due was AED 230 a day. | Pay AED 900 at the basic rate or AED 1,560 at today's total rate. |
+| Q072 | Nikhil can take the remaining three working days separately and is still within six months of the birth. | Pay nothing because he went back to work after two days. |
+| Q073 | Removing 25 unpaid days leaves exactly three 365-day years at the last basic rate. | Use total pay for the 63 days and award AED 15,750. |
+| Q074 | The job is shared in agreed proportions of two fifths and three fifths. | Split the pay equally at AED 1,800 each. |
+| Q075 | The express term brings the daily hour on the bus into working time. Each of the four days runs an hour over. | Pay no overtime because travel to work never counts. |
