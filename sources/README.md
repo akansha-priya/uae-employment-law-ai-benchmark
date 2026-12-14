@@ -120,3 +120,7 @@ A few things were judgement calls:
 12. Resolution Article 13(1) allows fundamentally different work "as an exception that is considered necessary, or to
     prevent an accident, or to repair damage caused by the worker", which reads wider than Decree-Law Article 12(1).
     Q028 uses a permanent move, which neither text allows without consent, so the difference doesn't decide it.
+13. Article 25(1)(a) allows loan repayments "within the maximum limit of the monthly deduction percentage from the
+    worker's wage stipulated in this Article", but the Article sets several limits (20% in (b), 5% in (f), a quarter
+    in (g), five days in (h) and 50% overall in clause 2) and doesn't say which one applies to loans. Q069 was
+    reworded to leave loans out.
